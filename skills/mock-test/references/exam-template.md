@@ -1,13 +1,13 @@
 # Exam Template — `mock-test`
 
-Use this structure when writing `Mock_Ujian_<Topic>.md`. Keep Parts A and B spoiler-free; place all answers and explanations in Part C.
+Use this structure when writing `Mock_Ujian_<Topic>.md`. Keep Parts A, B, and C spoiler-free; place all answers and explanations in Part D.
 
 ```markdown
 # Mock Ujian Lengkap & Pembahasan — <Course / Topic>
 
 > **Cakupan:** <List of modules or sections covered>
 > **Sifat Soal:** Menguji pemahaman konsep krusial, *trade-off*, dan *common pitfalls* (soal jebakan).
-> **Petunjuk:** Kerjakan **Bagian A** dan **Bagian B** terlebih dahulu sebelum melihat **Bagian C (Kunci Jawaban & Pembahasan)**!
+> **Petunjuk:** Kerjakan **Bagian A**, **Bagian B**, dan **Bagian C** terlebih dahulu sebelum melihat **Bagian D (Kunci Jawaban & Pembahasan)**!
 
 ---
 
@@ -22,7 +22,15 @@ Use this structure when writing `Mock_Ujian_<Topic>.md`. Keep Parts A and B spoi
 
 ---
 
-## Bagian B: Studi Kasus & Analisis (<M> Soal)
+## Bagian B: Benar / Salah (<K> Soal)
+
+### Pernyataan 1 (<Module / Section>)
+<Single unambiguous statement testing an edge case, reversed rule, or common misconception.>
+- `[ ]` Benar  /  `[ ]` Salah
+
+---
+
+## Bagian C: Studi Kasus & Analisis (<M> Soal)
 
 ### Kasus 1 (<Module / Section>)
 **Konteks:** <Short concrete system, query, or code snippet.>
@@ -33,7 +41,7 @@ Use this structure when writing `Mock_Ujian_<Topic>.md`. Keep Parts A and B spoi
 
 ---
 
-## Bagian C: Kunci Jawaban & Pembahasan
+## Bagian D: Kunci Jawaban & Pembahasan
 
 ### Kunci & Pembahasan Bagian A
 - **Soal 1 — Jawaban: B**
@@ -43,7 +51,11 @@ Use this structure when writing `Mock_Ujian_<Topic>.md`. Keep Parts A and B spoi
     - `C`: <Specific flaw>
     - `D`: <Specific flaw>
 
-### Pembahasan & Rubrik Bagian B
+### Kunci & Pembahasan Bagian B
+- **Pernyataan 1 — Jawaban: Salah**
+  - **Penjelasan:** <Why the statement is True or False, plus the corrected rule if False.>
+
+### Pembahasan & Rubrik Bagian C
 - **Kasus 1:**
   - **Poin wajib (Rubrik):**
     1. <Key flaw/diagnosis (bobot X%)>
