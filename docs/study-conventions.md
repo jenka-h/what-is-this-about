@@ -2,7 +2,7 @@
 
 Shared conventions used by the study skills in this repository so generated notes, diagrams, and assessments stay consistent across courses and render cleanly in Obsidian, GitHub, and standard Markdown viewers.
 
-> **Adapting to existing folders:** If your course folder already uses a custom layout or language (e.g., `PPT/` and `Modul_Belajar/` in Indonesian), the skills automatically adapt to your existing structure and language while following these principles.
+> **Adapting to existing folders:** If your course folder already uses a custom layout or non-English filenames (e.g., `lectures/` and `study_notes/`), the skills automatically adapt to your existing structure and language while following these principles.
 
 ## 1. Default Course Directory Layout
 
