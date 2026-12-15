@@ -14,9 +14,9 @@ Turn raw `.pdf` or `.pptx` lecture materials into clean, exam-ready `.md` study 
 ## Workflow
 
 ### 1. Discover Inputs and Output Paths
-- Locate the source `.pdf` or `.pptx` file(s) (for example, inside `PPT/` or `ppt/`).
-- Set up output directories in the course folder:
-  - `Modul_Belajar/` for structured `.md` chapters and the study map.
+- Locate the source `.pdf` or `.pptx` file(s) (for example, inside `slides/` or an existing slide directory in the course folder).
+- Determine output directories in the course folder (respecting existing directories if present, or creating defaults):
+  - `notes/` for structured `.md` chapters and the study map.
   - `diagrams/` for curated visual `.png` files.
 - Match the language of the user's prompt or source slides while keeping canonical technical terms in English.
 
@@ -40,7 +40,7 @@ Review candidate slide PNGs and embedded images with `read_file` to decide which
 Copy only the selected visuals into `diagrams/` using descriptive, prefixed names (e.g., `01_http_evolution.png`, `03_recovery_wal_flow.png`). If a rendered PDF page contains excess whitespace or surrounding bullet text around a single diagram, crop or note the specific figure cleanly before saving to `diagrams/`.
 
 ### 4. Write Structured Markdown Modules
-Synthesize the extracted text and selected visuals into numbered chapter files inside `Modul_Belajar/` (e.g., `01_Bab1_Internet_App_dan_HTTP_Protocol.md`) following [module-template.md](./references/module-template.md).
+Synthesize the extracted text and selected visuals into numbered chapter files inside `notes/` (e.g., `01_Chapter1_HTTP_and_Web_Architecture.md`) following [module-template.md](./references/module-template.md).
 
 Rules while writing:
 - Group related slide decks logically into cohesive chapters rather than blindly creating one giant dump per slide.
@@ -50,9 +50,9 @@ Rules while writing:
 - End every chapter with a **Common Pitfalls & Exam Traps** section grounded in the slide material.
 
 ### 5. Create or Update the Study Map
-Create `00_Panduan_Belajar_dan_Peta_Materi.md` in `Modul_Belajar/` indexing every module, its source slide files, its main focus, and an overall Big Picture diagram/flow connecting the chapters (see [module-template.md](./references/module-template.md)).
+Create `00_Study_Guide_and_Map.md` in `notes/` indexing every module, its source slide files, its main focus, and an overall Big Picture diagram/flow connecting the chapters (see [module-template.md](./references/module-template.md)).
 
 ### 6. Verify Outputs
-- Confirm every `![](../diagrams/...)` link in `Modul_Belajar/*.md` resolves to an existing `.png` file in `diagrams/`.
+- Confirm every `![](../diagrams/...)` link in `notes/*.md` resolves to an existing `.png` file in `diagrams/`.
 - Confirm no unused temporary extraction files were created inside the course directory.
 - Report the created modules, study map, and curated diagram count to the user with clickable file links.

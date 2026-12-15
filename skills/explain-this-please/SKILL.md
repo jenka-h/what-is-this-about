@@ -16,7 +16,7 @@ Provide a clear, memorable explanation of any concept using a consistent four-pa
 
 ### 1. Ground in Workspace Context (If Present)
 - Identify the target concept(s) in the user's prompt.
-- If the active workspace contains study `.md` files (e.g., `Modul_Belajar/*.md` or a glossary), quickly search and read the matching section(s) so your definitions align with the course terminology and you can link directly to them in part **(d)**.
+- If the active workspace contains study `.md` files (e.g., `notes/*.md`, existing study modules, or a glossary), quickly search and read the matching section(s) so your definitions align with the course terminology and you can link directly to them in part **(d)**.
 - Match the user's prompt language while keeping canonical technical terms in English.
 
 ### 2. Respond Using the Strict 4-Part Structure
