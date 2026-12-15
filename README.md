@@ -1,6 +1,6 @@
 # what-is-this-about
 
-An open-source collection of custom [Antigravity](https://antigravity.google) agent skills for turning raw lecture slides into structured Markdown study modules, interactive tutoring sessions, key-term breakdowns, concept explanations, and trap-aware mock exams.
+A custom [Antigravity](https://antigravity.google) agent skills for turning raw lecture slides into structured Markdown study modules, interactive tutoring sessions, key-term breakdowns, concept explanations, and trap-aware mock exams.
 
 ## Available Skills
 
@@ -67,15 +67,6 @@ All skills work out of the box with Antigravity. For `structure-learning`'s slid
 - **Interactive study session:** *"Run `focus-study` on `notes/01_Chapter1_HTTP.md` and quiz me section by section."*
 - **Generate a mock exam:** *"Use `mock-test` on `notes/` to build a final practice exam."*
 - **Explain a concept:** *"Use `explain-this-please` to explain Head-of-Line Blocking."*
-
-## Contributing
-
-Contributions are welcome! To add or improve a skill:
-
-1. Create or edit `skills/<skill-name>/SKILL.md` with valid `name` and `description` YAML frontmatter.
-2. Place bulky templates under `references/` and helper scripts under `scripts/`.
-3. Keep workflows self-contained, workspace-agnostic, and free of personal/machine-specific paths.
-4. Open a pull request describing what the skill does and how you verified it.
 
 ## License
 
